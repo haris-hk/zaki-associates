@@ -201,12 +201,12 @@ export default function About() {
             </p>
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-6 gap-9 lg:gap-8">
-            {team.map((member, i) => (
+            {team.filter((member) => member.id !== "zaki").map((member, i) => (
               <Link
                 key={member.id}
                 to={`/team/${member.id}`}
                 className={`team-card group block min-w-0 lg:col-span-2 ${
-                  team.length === 5 && i === 3 ? "lg:col-start-2" : ""
+                  team.filter((item) => item.id !== "zaki").length === 4 && i === 2 ? "lg:col-start-2" : ""
                 }`}
               >
                 <div className="relative bg-sage overflow-hidden aspect-[4/4.5]">

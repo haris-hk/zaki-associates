@@ -3,7 +3,7 @@ import EnquiryForm from '../components/EnquiryForm';
 import { useState } from 'react';
 import { Link } from 'react-router';
 import StarburstIcon from '../components/StarburstIcon';
-import zakiPortrait from '../assets/Mohammed-Zaki-1-1.png';
+import brandLogo from '../assets/logo-dark.svg';
 
 const trustItems = [
   'Data-Driven Strategies',
@@ -139,23 +139,13 @@ export default function Home() {
       {/* ABOUT / APPROACH PREVIEW */}
       <section className="bg-[#F7F8F4] py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-16 items-start">
-          {/* Portrait */}
-          <div className="relative">
+          {/* Firm identity panel */}
+          <div className="relative min-h-[400px] sm:min-h-[500px] ml-4 bg-[#dce4db] flex items-center justify-center overflow-hidden">
             <div className="absolute inset-y-0 left-0 w-1 bg-[#0B4A46]/20" />
-            <div className="ml-4 bg-[#dce4db] overflow-hidden">
-              <img decoding="async" loading="lazy"
-                src={zakiPortrait}
-                alt="Mohammed Zaki, Founder & Principal"
-                width="608"
-                height="658"
-                className="w-full h-[400px] sm:h-[500px] object-contain object-bottom pt-10 px-4 sm:px-8"
-              />
-            </div>
-            <div className="mt-4 pl-4">
-              <div className="font-display text-lg font-light text-[#1A1A18]">M. Zaki</div>
-              <div className="text-[10px] tracking-[0.2em] uppercase text-[#0B4A46] font-body mt-1">
-                Founder & Principal
-              </div>
+            <div className="absolute inset-8 border border-[#0B4A46]/10" aria-hidden="true" />
+            <div className="relative w-[72%] max-w-[360px] text-center">
+              <img src={brandLogo} alt="M. Zaki & Associates, Chartered Accountants" width="1533" height="491" className="w-full h-auto" />
+              <p className="mt-8 text-[10px] tracking-[0.25em] uppercase text-[#0B4A46]/70 font-body">Financial perspective. Personal commitment.</p>
             </div>
           </div>
 
