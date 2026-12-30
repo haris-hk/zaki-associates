@@ -60,9 +60,9 @@ export default function Footer() {
                 <a className="break-all" href="mailto:mzaki@zakiassociates.com">mzaki@zakiassociates.com</a>
               </div>
               <div className="text-[11px] leading-relaxed">
-                FL 6/1, Gulshan-e-Iqbal, Block 6<br />
-                Main Rashid Minhas Road<br />
-                Karachi, Pakistan
+                41-U, Dr. Mahmood Husain Road<br />
+                Block 6 P.E.C.H.S.<br />
+                Karachi, 75400
               </div>
             </div>
           </div>

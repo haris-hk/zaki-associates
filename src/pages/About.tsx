@@ -302,10 +302,10 @@ export default function About() {
               +92-333-2174900
             </a>
             <p className="text-sm text-charcoal-muted leading-7">
-              FL 6/1, Gulshan-e-Iqbal, Block 6<br />
-              Main Rashid Minhas Road
+              41-U, Dr. Mahmood Husain Road<br />
+              Block 6 P.E.C.H.S.
               <br />
-              Karachi, Pakistan
+              Karachi, 75400
             </p>
           </div>
           <EnquiryForm />

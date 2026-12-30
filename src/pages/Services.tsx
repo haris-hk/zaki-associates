@@ -284,7 +284,7 @@ export default function Services() {
                 </div>
                 <div>
                   <div className="text-[9px] tracking-[0.3em] uppercase text-[#B9FF8A] mb-1">Visit us at</div>
-                  <div>FL 6/1, Gulshan-e-Iqbal, Block 6<br />Main Rashid Minhas Road<br />Karachi, Pakistan</div>
+                  <div>41-U, Dr. Mahmood Husain Road<br />Block 6 P.E.C.H.S.<br />Karachi, 75400</div>
                 </div>
               </div>
             </div>
